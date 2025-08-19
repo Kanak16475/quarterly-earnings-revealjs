@@ -1,0 +1,81 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Quarterly Earnings Report</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js/dist/reveal.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js/dist/theme/black.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js/plugin/highlight/monokai.css">
+</head>
+<body>
+<div class="reveal">
+  <div class="slides">
+
+    <!-- Title Slide -->
+    <section>
+      <h1>Quarterly Earnings Report</h1>
+      <p><strong>Email:</strong> 23f1002831@ds.study.iitm.ac.in</p>
+      <aside class="notes">
+        Welcome stakeholders! This presentation covers quarterly performance with modern visualization.
+      </aside>
+    </section>
+
+    <!-- Markdown Slide -->
+    <section data-markdown>
+      <textarea data-template>
+## Key Highlights (Markdown Slide)
+
+- Revenue Growth: **15% YoY**
+- Net Profit: **₹120 Cr**
+- Customer Base: **+25%**
+
+Note: Written in Markdown
+      </textarea>
+    </section>
+
+    <!-- Animated Fragments -->
+    <section>
+      <h2>Business Segments</h2>
+      <p class="fragment">Retail Banking</p>
+      <p class="fragment">Corporate Banking</p>
+      <p class="fragment">Wealth Management</p>
+      <aside class="notes">Reveal each segment gradually using fragments.</aside>
+    </section>
+
+    <!-- Code Highlighting -->
+    <section>
+      <h2>Sample Python Code</h2>
+      <pre><code class="language-python">
+import pandas as pd
+
+data = pd.read_csv("earnings.csv")
+print(data.describe())
+      </code></pre>
+      <aside class="notes">Showcase Python code with syntax highlighting.</aside>
+    </section>
+
+    <!-- Math Formulas -->
+    <section>
+      <h2>Financial Formula</h2>
+      <p>Return on Investment (ROI):</p>
+      <p>$$ ROI = \frac{Net \, Profit}{Investment} \times 100 $$</p>
+      <aside class="notes">Explain ROI formula using MathJax rendering.</aside>
+    </section>
+
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/reveal.js/dist/reveal.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/reveal.js/plugin/markdown/markdown.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/reveal.js/plugin/highlight/highlight.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/reveal.js/plugin/math/math.js"></script>
+
+<script>
+  Reveal.initialize({
+    hash: true,
+    plugins: [ RevealMarkdown, RevealHighlight, RevealMath ]
+  });
+</script>
+</body>
+</html>
+
